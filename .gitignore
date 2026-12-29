@@ -1,0 +1,13 @@
+# Never commit Google Cloud credentials or secrets!
+service_account.json
+*credentials*.json
+.env
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.xlsx

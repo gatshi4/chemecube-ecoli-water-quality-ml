@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+openpyxl
+gspread
+google-auth
+google-api-python-client
